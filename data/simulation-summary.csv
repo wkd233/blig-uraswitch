@@ -1,0 +1,7 @@
+variant,ligand,trajectory_ns,saved_frames,median_helix_spacing_angstrom,median_helix_axis_angle_deg
+WT,urate,10,2001,27.85,126.22
+A69S,urate,10,2001,25.12,125.85
+WT,xanthine,10,2001,24.00,119.36
+A69S,xanthine,10,2001,25.91,124.57
+WT,apo,10,2001,26.07,133.36
+A69S,apo,10,2001,25.32,127.04
