@@ -22,11 +22,11 @@ I compared wild-type HucR and A69S under three conditions: urate-bound, xanthine
 | Switch-loop motion | Urate-bound A69S and WT sampled overlapping switch-loop conformations in both chains. |
 | Recognition-helix geometry | The A69S helices were closer together with urate and farther apart with xanthine relative to WT. The spacing shifts were comparable in magnitude to drift within individual trajectories. |
 
-These simulations support A69S as a candidate for functional testing. Urate induction and xanthine cross-response remain experimental questions.
+Across the simulations, A69S retained urate contacts and changed how xanthine sat in the binding pocket.
 
 - [Analysis notes and structural references](docs/analysis-notes.md)
 - [Six-system simulation summary (CSV)](data/simulation-summary.csv)
 
 ## 中文摘要
 
-B.L.I.G. UraSwitch 是我在 BioInnovation Hackathon 2026 独立完成的计算生物学项目，获 Track 3 **Best Foundational Synthetic & Molecular Biology**。我研究了 HucR 的 A69S 突变能否保留尿酸响应并减少黄嘌呤交叉响应，并使用 DKUCC 和 GROMACS 完成了六组 10 ns 分子动力学模拟。模拟中，A69S 保留了尿酸的主要接触，同时改变了黄嘌呤在结合口袋中的姿态和接触。实际的配体响应仍需功能实验验证。
+B.L.I.G. UraSwitch 是我在 BioInnovation Hackathon 2026 独立完成的计算生物学项目，获 Track 3 **Best Foundational Synthetic & Molecular Biology**。我研究了 HucR 的 A69S 突变能否保留尿酸响应并减少黄嘌呤交叉响应，并使用 DKUCC 和 GROMACS 完成了六组 10 ns 分子动力学模拟。模拟中，A69S 保留了尿酸的主要接触，同时改变了黄嘌呤在结合口袋中的姿态和接触。
